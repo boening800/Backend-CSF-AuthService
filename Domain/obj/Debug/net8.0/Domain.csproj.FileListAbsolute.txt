@@ -1,0 +1,11 @@
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Domain\obj\Debug\net8.0\ref\Domain.dll

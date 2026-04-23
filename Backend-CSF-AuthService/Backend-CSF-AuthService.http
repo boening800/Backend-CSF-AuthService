@@ -1,0 +1,6 @@
+@Backend_CSF_AuthService_HostAddress = http://localhost:5174
+
+GET {{Backend_CSF_AuthService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

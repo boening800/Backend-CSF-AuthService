@@ -1,0 +1,15 @@
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\boeni\Documents\CSF\Backend-CSF-AuthService\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
